@@ -57,3 +57,61 @@ if (printButton) {
   printButton.hidden = false;
   printButton.addEventListener('click', () => window.print());
 }
+
+// One public portfolio total. The browser stores only a flag, never a visitor ID.
+async function showVisitors() {
+  const badge = document.querySelector('.visitors');
+  if (!badge || location.origin !== 'https://swavafup.github.io' ||
+      !location.pathname.startsWith('/smartbookai/')) return;
+
+  const key = 'swavafup_smartbookai_visitors_578479708';
+  const flag = 'smartbookai:counted';
+  async function update() {
+    // Reserve the first visit before fetching so overlapping page loads do not both count.
+    let increment = false;
+    try {
+      if (!localStorage.getItem(flag)) {
+        localStorage.setItem(flag, '1');
+        increment = true;
+      }
+    } catch {
+      // With storage disabled, read the shared total without inflating it.
+    }
+
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 6000);
+    try {
+      const action = increment ? 'hit' : 'get';
+      const response = await fetch('https://countapi.mileshilliard.com/api/v1/' + action + '/' + key, {
+        cache: 'no-store',
+        credentials: 'omit',
+        referrerPolicy: 'no-referrer',
+        signal: controller.signal
+      });
+      if (!response.ok) throw new Error('Counter unavailable');
+      const {value} = await response.json();
+      if (!/^\d+$/.test(String(value)) || !Number.isSafeInteger(Number(value))) {
+        throw new Error('Invalid visitor count');
+      }
+      badge.querySelector('strong').textContent = Number(value).toLocaleString('en-US');
+      badge.hidden = false;
+    } catch {
+      // Allow a later page load to retry. Never display a fabricated total.
+      if (increment) localStorage.removeItem(flag);
+    } finally {
+      clearTimeout(timeout);
+    }
+  }
+
+  // Serialize first visits from simultaneous tabs when Web Locks are available.
+  if (navigator.locks) await navigator.locks.request(flag, update);
+  else await update();
+}
+
+function loadVisitorCount() {
+  if (document.visibilityState !== 'visible') return;
+  document.removeEventListener('visibilitychange', loadVisitorCount);
+  showVisitors().catch(() => {}); // A blocked counter must not interfere with navigation.
+}
+document.addEventListener('visibilitychange', loadVisitorCount);
+loadVisitorCount();
