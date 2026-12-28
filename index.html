@@ -3,108 +3,139 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Resume of Muhammed Swavaf, AI and Data Science Research Assistant.">
-  <title>Muhammed Swavaf | Resume</title>
-  <style>
-    @page { size: letter; margin: 0.55in 0.65in; }
-    * { box-sizing: border-box; }
-    body { margin: 0; color: #111; background: #fff; font: 10.4pt/1.35 Arial, Helvetica, sans-serif; }
-    main { max-width: 8.5in; margin: 0 auto; padding: 0.55in 0.65in; }
-    header { text-align: center; margin-bottom: 16px; }
-    h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: 25pt; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
-    .contact { margin: 5px 0 0; font-size: 9.5pt; }
-    .contact a { color: inherit; text-decoration: none; }
-    .contact span + span::before { content: " | "; padding: 0 2px; }
-    section { margin-top: 15px; }
-    h2 { margin: 0 0 7px; padding-bottom: 2px; border-bottom: 1.5px solid #111; font-size: 11pt; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
-    .summary { margin: 0; }
-    .entry { margin-top: 10px; }
-    .entry:first-of-type { margin-top: 0; }
-    .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
-    .entry-title { font-weight: 700; }
-    .date { flex: 0 0 auto; font-weight: 700; white-space: nowrap; }
-    .subline { margin-top: 1px; font-style: italic; }
-    ul { margin: 4px 0 0 18px; padding: 0; }
-    li { margin: 1px 0; }
-    .project-title { font-weight: 700; }
-    .skills p, .education p, .awards { margin: 4px 0 0; }
-    .label { font-weight: 700; }
-    @media screen { body { background: #f2f2f2; } main { min-height: 11in; background: #fff; box-shadow: 0 1px 8px rgba(0,0,0,.12); } }
-    @media print { main { padding: 0; box-shadow: none; } }
-  </style>
+  <title>Muhammed Swavaf — AI &amp; Data Science Researcher</title>
+  <meta name="description" content="Research, publications and experience of Muhammed Swavaf at United Arab Emirates University.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="portfolio.css">
+  <script defer src="site.js"></script>
+  <script defer src="field.js"></script>
 </head>
-<body>
-  <main>
-    <header>
-      <h1>Muhammed Swavaf</h1>
-      <p class="contact">
-        <span>Abu Dhabi, UAE</span><span>+971 52 627 9392</span><span><a href="mailto:swavaf@hotmail.com">swavaf@hotmail.com</a></span><span><a href="https://scholar.google.com/citations?user=Ow-hR30AAAAJ">Google Scholar</a></span><span><a href="https://orcid.org/0009-0008-4545-8003">ORCID</a></span>
-      </p>
-    </header>
-
-    <section>
-      <h2>Professional Summary</h2>
-      <p class="summary">Research Assistant specializing in artificial intelligence, machine learning, and data science. Experienced in computer vision, large language models, medical imaging, and intelligent systems, with strengths in reproducible ML pipelines, large-scale GPU experimentation, and applied research delivery.</p>
-    </section>
-
-    <section>
-      <h2>Experience</h2>
-      <div class="entry">
-        <div class="entry-head"><span class="entry-title">United Arab Emirates University, Al Ain, UAE</span><span class="date">Sep 2022–Present</span></div>
-        <div class="subline">Research Assistant, AI and Data Science</div>
-        <ul>
-          <li>Develop AI-based computer-vision pipelines for safety-critical perception and human-computer interaction, from data preparation through statistical evaluation.</li>
-          <li>Develop and evaluate CNNs, Vision Transformers, U-Net, and vision-language models for detection, segmentation, scene analysis, crack detection, and object localization.</li>
-          <li>Run large-scale experiments on NVIDIA DGX-1, A100, and L40S GPU platforms; build reproducible environments with Docker, Conda, and CUDA.</li>
-          <li>Developed a GPU access-management interface and UAEU-CIT research platform using SharePoint, Power Apps, and Power BI.</li>
-          <li>Direct and manage 30+ student and graduate research projects in AI, computer vision, multimodal systems, and autonomous systems.</li>
-        </ul>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#home"><img src="mark.svg" alt="Muhammed Swavaf home" width="65" height="31"></a>
+      <button hidden class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg></button>
+      <nav id="nav" aria-label="Primary">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#awards">Awards</a>
+      </nav>
+      <a class="btn touch" href="contact.html">Get in touch <svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-label="Introduction">
+      <div class="intro">
+        <div class="eyebrow">AI &amp; Data Science Researcher</div>
+        <h1>Muhammed<br>Swavaf<span>.</span></h1>
+        <p>I’m a research assistant at <strong>United Arab Emirates University</strong> working on computer vision, medical imaging, and human–robot interaction.</p>
+        <div class="actions">
+          <a class="btn dark" href="#publications">View publications <svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v18m-8-8 8 8 8-8"/></svg></a>
+          <a class="btn" href="cv.html"><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M14 2H5v20h14V7l-5-5v5h5M9 12h6m-6 4h5"/></svg> View CV</a>
+        </div>
+        <div class="connect">
+          <span><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/></svg> Abu Dhabi, UAE</span>
+          <div class="networks"><a aria-label="Google Scholar" title="Google Scholar" href="https://scholar.google.com/citations?user=Ow-hR30AAAAJ"><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="m0 10 12-9 12 9-5 4a8 8 0 0 0-14 0z"/><circle cx="12" cy="17" r="6" fill="currentColor" stroke="none"/></svg></a><a aria-label="ORCID" title="ORCID" href="https://orcid.org/0009-0008-4545-8003"><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle fill="currentColor" stroke="none" cx="12" cy="12" r="11"/><path stroke="var(--paper)" d="M7 9v8m4-8v8h2a4 4 0 0 0 0-8zM7 6h.05"/></svg></a><a aria-label="GitHub" title="GitHub" href="https://github.com/swavafup"><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.6 22.4q.8.1.8-.6v-2.2c-3.4.8-4.1-1.5-4.1-1.5-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.5 1 .1-.7.4-1.2.7-1.5-2.7-.3-5.5-1.3-5.5-5.8 0-1.3.5-2.4 1.3-3.2-.1-.4-.6-1.6.1-3.3 0 0 1-.3 3.4 1.2a12 12 0 0 1 6.1 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 2.9.1 3.3.8.8 1.3 1.9 1.3 3.2 0 4.5-2.8 5.5-5.5 5.8.5.4.8 1.1.8 2.2v3.3q0 .7.8.6A11.5 11.5 0 0 0 12 .8"/></svg></a><a aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/muhammed-swavaf/"><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="2" fill="currentColor" stroke="none"/><path stroke-width="3" stroke-linecap="butt" stroke="var(--paper)" d="M6.5 9v10m0-14v2.6m5 1.4v10m0-5c0-5 6.6-6 6.6-.5V19"/></svg></a></div>
+        </div>
       </div>
-      <div class="entry">
-        <div class="entry-head"><span class="entry-title">Bakaal Technologies LLC, Dubai, UAE</span><span class="date">Mar 2019–Aug 2022</span></div>
-        <div class="subline">Lead Software Developer</div>
-        <ul>
-          <li>Led mobile and web financial-application development using .NET, MS SQL, Java, Swift, and Dart across the full software development lifecycle.</li>
-          <li>Built analytics dashboards with Tableau, Microsoft Power BI, and Google Analytics; mentored junior developers and interns.</li>
-        </ul>
+      <figure class="visual" aria-label="Interactive mathematical illustrations">
+        <div class="plot">
+          <canvas id="field" width="640" height="440" role="img" aria-label="A three-dimensional surface traced in charcoal and orange dots"></canvas>
+        </div>
+        <figcaption>
+          <output>Fig. 01  /  Neural terrain</output>
+          <div hidden class="controls">
+            <button aria-label="Previous illustration" value="-1"><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 12H3m8 8-8-8 8-8"/></svg></button>
+            <button aria-label="Next illustration" value="1"><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="research" class="block">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Research areas</h2>
+          <a class="link" href="research.html">Explore research <svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+        </div>
+        <div class="tiles">
+        <a class="tile" href="research.html#vision">
+          <div class="tile-top"><svg class="icon " width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 14V4h10m22 0h10v10M3 34v10h10m22 0h10V34M5 24Q24 0 43 24 24 48 5 24Z"/><circle cx="24" cy="24" r="7" stroke="var(--accent)" stroke-width="2.2"/><circle cx="24" cy="24" r="2" fill="var(--accent)" stroke="none"/></svg><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+          <h3>Computer vision</h3>
+          <p>Detecting cracks and measuring their severity in roads, floor tiles, and tunnels.</p>
+        </a>
+        <a class="tile" href="research.html#imaging">
+          <div class="tile-top"><svg class="icon " width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 42c-5 1-8-2-8-6-6 0-9-8-5-12-4-5-1-11 4-12C11 5 20 2 24 8c4-6 13-3 13 4 5 1 8 7 4 12 4 4 1 12-5 12 0 5-8 9-12 3l-4 3ZM24 8v31M11 12q7 0 7 7m-6 17q0-7 6-7M7 24h5m25-12q-7 0-7 7m6 17q0-7-6-7"/><path stroke="var(--accent)" stroke-width="2.4" d="M26 24h5l3-6 4 11 3-5h6"/></svg><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+          <h3>Medical imaging</h3>
+          <p>Segmenting brain tumors in MRI scans and studying how prompts affect accuracy.</p>
+        </a>
+        <a class="tile" href="research.html#robotics">
+          <div class="tile-top"><svg class="icon " width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="6" y="13" width="36" height="28" rx="9"/><path d="M24 13V9M2 23v8m44-8v8M17 32q7 5 14 0"/><circle cx="24" cy="6" r="3" stroke="var(--accent)"/><path d="M17 22v3m14-3v3" stroke-width="4" stroke="var(--accent)"/></svg><svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+          <h3>Human–robot interaction</h3>
+          <p>Studying how people read emotion in a robot’s voice, face, and behavior.</p>
+        </a>
+        </div>
       </div>
-      <div class="entry">
-        <div class="entry-head"><span class="entry-title">Lulu Group International, Cochin, India</span><span class="date">Jul 2017–Jul 2018</span></div>
-        <div class="subline">Software Developer</div>
-        <ul><li>Developed enterprise e-commerce hybrid mobile applications and REST APIs; implemented performance validation, deployment processes, and analytics pipelines.</li></ul>
+    </section>
+    <section id="publications" class="block">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Selected publications</h2>
+          <a class="link" href="publications_details.html">Publication list <svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a>
+        </div>
+        <article id="sam" class="paper" data-type="journal">
+          <div class="meta">2024 <span>/</span> Scientific Reports</div>
+          <h3><a href="publications_details.html#sam">Evaluating segment anything model (SAM) on MRI scans of brain tumors <svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
+          <p>Luqman Ali, Fady Alnajjar, <strong>Muhammed Swavaf</strong>, Omar Elharrouss, Alaa Ali Abd-alrazaq, Rafat Damseh</p>
+
+        </article>
+        <article id="rs-net" class="paper" data-type="journal">
+          <div class="meta">2024 <span>/</span> Journal of Big Data</div>
+          <h3><a href="publications_details.html#rs-net">Rs-net: Residual Sharp U-Net architecture for pavement crack segmentation and severity assessment <svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
+          <p>Luqman Ali, Hamad Aljassmi, <strong>Muhammed Swavaf</strong>, Wasif Khan, Fady Alnajjar</p>
+
+        </article>
+        <article id="yolo" class="paper" data-type="journal">
+          <div class="meta">2024 <span>/</span> IEEE</div>
+          <h3><a href="publications_details.html#yolo">Navigating the YOLO Landscape: A Comparative Study of Object Detection Models for Emotion Recognition <svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></h3>
+          <p>Medha Mohan Ambali Parambil, Luqman Ali, <strong>Muhammed Swavaf</strong>, Salah Bouktif, Munkhjargal Gochoo, Hamad Aljassmi, Fady Alnajjar</p>
+
+        </article>
+        <a class="link" href="https://scholar.google.com/citations?user=Ow-hR30AAAAJ">Full record on Google Scholar <svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       </div>
     </section>
-
-    <section>
-      <h2>Research Projects</h2>
-      <div class="entry"><span class="project-title">AI and Robotics Lab:</span> Brain-tumor classification and segmentation; NAO and Pepper robot perception, speech, and emotion analysis; sentiment analysis and NLP for AI avatars; humanoid-agent research; and Aflaj tunnel crack detection using swarm robotics.</div>
-      <div class="entry"><span class="project-title">Autonomous Systems and IoT Lab:</span> GPU-based training workflows for drones and unmanned systems, NVIDIA DGX-1 benchmarking and mixed-precision guidance, and a role-based CIT research and request-management platform.</div>
-      <div class="entry"><span class="project-title">Emirates Center for Mobility Research:</span> Crack detection, object localization, and semantic segmentation with CNNs and Vision Transformers; driving-simulator research on text, image, alarm, and voice reminders.</div>
+    <section id="experience" class="block">
+      <div class="wrap split">
+        <div><h2>Experience</h2><a class="link" href="cv.html">View full CV <svg class="icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div>
+        <div>
+          <div class="row"><div><h3>Research Assistant, AI and Data Science</h3><p>United Arab Emirates University, Al Ain, UAE</p></div><span>Sep 2022–Present</span></div>
+          <div class="row"><div><h3>Lead Software Developer</h3><p>Bakaal Technologies LLC, Dubai, UAE</p></div><span>Mar 2019–Aug 2022</span></div>
+          <div class="row"><div><h3>Software Developer</h3><p>Lulu Group International, Cochin, India</p></div><span>Jul 2017–Jul 2018</span></div>
+        </div>
+      </div>
     </section>
-
-    <section class="skills">
-      <h2>Technical Skills</h2>
-      <p><span class="label">Programming:</span> Python, SQL, Java, C++, Swift, .NET, JavaScript, Dart, XML, HTML, CSS</p>
-      <p><span class="label">AI &amp; Data Science:</span> Pandas, NumPy, OpenCV, Keras, PyTorch, TensorFlow, PySpark, Tableau, Power BI, agentic AI, LLMs, CNNs, Vision Transformers, vision-language models</p>
-      <p><span class="label">Platforms &amp; Tools:</span> Linux, Docker, Kubernetes, CUDA, Conda, NVIDIA DGX-1, A100 GPU, SharePoint, Power Apps, Visual Studio, Android Studio, Xcode, Flutter, React Native, Microsoft SQL Server, WordPress, Raspberry Pi</p>
-    </section>
-
-    <section class="education">
-      <h2>Education</h2>
-      <div class="entry-head"><span><span class="entry-title">Master of Computer Applications</span>, Government Engineering College Thrissur</span><span class="date">2012–2015</span></div>
-      <div class="entry-head"><span><span class="entry-title">Bachelor of Computer Science</span>, University of Calicut</span><span class="date">2009–2012</span></div>
-    </section>
-
-    <section>
-      <h2>Publications &amp; Awards</h2>
-      <p><span class="label">Publications:</span> 10+ peer-reviewed publications (2023–2026) in applied AI, computer vision, LLMs, and data-driven systems. Complete record available via Google Scholar and ORCID.</p>
-      <ul class="awards">
-        <li>Appreciation Award, DRIFTx Exhibition, UAEU, 2024</li>
-        <li>First Prize, AI &amp; IoT Excellence Award (Government Track), IEEE UAE, 2023</li>
-        <li>First Prize, UAE Hackathon (Researchers Track), TDRA, 2023</li>
-        <li>Best Demonstration Award, Abu Dhabi AI Connect, 2022</li>
-      </ul>
+    <section id="awards" class="block">
+      <div class="wrap split">
+        <h2>Awards &amp; honors</h2>
+        <div>
+          <div class="row"><div><h3>Appreciation Award</h3><p>DRIFTx Exhibition, UAEU</p></div><span>2024</span></div>
+          <div class="row"><div><h3>First Prize · AI &amp; IoT Excellence Award</h3><p>Government Track, IEEE UAE</p></div><span>2023</span></div>
+          <div class="row"><div><h3>First Prize · UAE Hackathon</h3><p>Researchers Track, TDRA</p></div><span>2023</span></div>
+          <div class="row"><div><h3>Best Demonstration Award</h3><p>Abu Dhabi AI Connect</p></div><span>2022</span></div>
+        </div>
+      </div>
     </section>
   </main>
+  <footer>
+    <div class="wrap foot">
+      <span>© Muhammed Swavaf</span>
+      <a href="research.html#careers">UAE academic careers</a>
+      <a href="about.html">Privacy policy</a>
+      <a href="contact.html">Contact</a>
+      <a class="back" href="#home">Back to top ↑</a>
+    </div>
+  </footer>
 </body>
 </html>
